@@ -110,16 +110,19 @@ treatment: >+
   - **IVC filter:** only if anticoagulation is absolutely contraindicated or PE
   recurs despite adequate anticoagulation.
 
-  - Compression stockings are not routinely recommended. **Outpatient
-  management** for selected low-risk patients (sPESI 0 / Hestia negative).
-  Distal DVT: treat or serial ultrasound surveillance per local policy.
+  - Compression stockings are not routinely recommended.
+
+  - **Outpatient management** for selected low-risk patients (sPESI 0 / Hestia
+  negative).
+
+  - **Distal DVT:** treat or serial ultrasound surveillance per local policy.
 
   - **Prevention:** all admitted patients need a **VTE risk assessment within 24
   hours**. LMWH (e.g. enoxaparin 40 mg SC daily; 20 mg if eGFR <30) unless
   bleeding risk is high, in which case use mechanical prophylaxis (intermittent
   pneumatic compression), with regular reassessment.
 
-protocols: >
+protocols: >+
   - **NICE NG158** (VTE diagnosis, management and thrombophilia testing) and the
   local **PE pathway**. **Massive PE** algorithm with critical care and senior
   involvement. **ALS**: thrombosis as a reversible cause.
@@ -131,6 +134,7 @@ protocols: >
   idarucizumab for dabigatran, andexanet or PCC for factor Xa inhibitors,
   vitamin K and PCC for warfarin) per local guideline. Check renal function and
   weight before DOAC dosing.
+
 
   > **Chronic thromboembolic pulmonary hypertension (CTEPH)**
 
@@ -152,5 +156,3 @@ protocols: >
 
   >
 ---
-
-
