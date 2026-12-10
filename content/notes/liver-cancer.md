@@ -2,6 +2,7 @@
 title: Liver cancer (hepatocellular carcinoma and cholangiocarcinoma)
 specialty:
   - content/specialties/gastroenterology-and-hepatology.md
+  - content/specialties/cancer-medicine.md
 category: content/categories/haem-and-oncology.md
 short: Liver cancer
 keywords: >-
