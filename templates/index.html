@@ -18,6 +18,10 @@
 </header>
 
 <main>
+<div class="view" id="view" role="group" aria-label="Layout" hidden>
+  <button type="button" data-view="list" aria-pressed="true" aria-label="List view" title="List view"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="2" y="3" width="16" height="3" rx="1"/><rect x="2" y="8.5" width="16" height="3" rx="1"/><rect x="2" y="14" width="16" height="3" rx="1"/></svg></button>
+  <button type="button" data-view="boxes" aria-pressed="false" aria-label="Box view" title="Box view"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="7" height="7" rx="1.5"/><rect x="11" y="2" width="7" height="7" rx="1.5"/><rect x="2" y="11" width="7" height="7" rx="1.5"/><rect x="11" y="11" width="7" height="7" rx="1.5"/></svg></button>
+</div>
 <ul class="specs" id="specialties">
 {{specialties}}
 </ul>
@@ -26,5 +30,28 @@
 </main>
 
 </div>
+<script>
+(function () {
+  var list = document.getElementById("specialties");
+  var bar = document.getElementById("view");
+  var buttons = bar.querySelectorAll("button");
+  function show(view) {
+    list.classList.toggle("boxes", view === "boxes");
+    buttons.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.view === view));
+    });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      show(b.dataset.view);
+      try { localStorage.setItem("homeView", b.dataset.view); } catch (e) {}
+    });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem("homeView"); } catch (e) {}
+  show(saved === "boxes" ? "boxes" : "list");
+  bar.hidden = false;
+})();
+</script>
 </body>
 </html>
