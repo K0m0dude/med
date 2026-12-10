@@ -4,6 +4,7 @@ title: >-
   neurogenic)
 specialty:
   - content/specialties/gastroenterology-and-hepatology.md
+  - content/specialties/acute-medicine.md
 category: content/categories/emergency-and-trauma.md
 short: Shock
 keywords: >-
