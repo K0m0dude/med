@@ -3,6 +3,7 @@ title: Surgical site infection
 specialty:
   - content/specialties/gastrointestinal-surgery.md
   - content/specialties/acute-medicine.md
+  - content/specialties/infectious-diseases.md
 category: content/categories/surgery.md
 short: Surgical site infection
 keywords: >-
