@@ -4,10 +4,12 @@ specialty:
   - content/specialties/acute-medicine.md
   - content/specialties/respiratory-medicine.md
   - content/specialties/cardiology.md
+  - content/specialties/vascular-surgery.md
 category: content/categories/haem-and-oncology.md
 short: DVT and PE
-keywords: pulmonary embolism dvt deep vein thrombosis wells score d-dimer ctpa
-  doac apixaban heparin thrombolysis massive pe
+keywords: >-
+  pulmonary embolism dvt deep vein thrombosis wells score d-dimer ctpa doac
+  apixaban heparin thrombolysis massive pe
 order: 250
 draft: false
 pinned: false
@@ -122,7 +124,7 @@ treatment: >+
   bleeding risk is high, in which case use mechanical prophylaxis (intermittent
   pneumatic compression), with regular reassessment.
 
-protocols: >+
+protocols: >
   - **NICE NG158** (VTE diagnosis, management and thrombophilia testing) and the
   local **PE pathway**. **Massive PE** algorithm with critical care and senior
   involvement. **ALS**: thrombosis as a reversible cause.
