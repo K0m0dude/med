@@ -2,6 +2,7 @@
 title: Spinal disorders and injuries
 specialty:
   - content/specialties/trauma-and-orthopaedics.md
+  - content/specialties/rheumatology.md
 category: content/categories/emergency-and-trauma.md
 short: Spine
 keywords: >-
