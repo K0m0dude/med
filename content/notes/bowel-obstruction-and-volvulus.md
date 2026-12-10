@@ -2,6 +2,7 @@
 title: Bowel obstruction (mechanical and non-mechanical) and volvulus
 specialty:
   - content/specialties/gastroenterology-and-hepatology.md
+  - content/specialties/acute-medicine.md
 category: content/categories/surgery.md
 short: Bowel obstruction and volvulus
 keywords: >-
