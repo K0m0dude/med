@@ -430,7 +430,7 @@ def main():
         spec_cards.append(
             f'  <li class="spec" style="--c:{sp["colour"]}">\n    <h2>{E(sp["title"])}</h2>\n    {desc}'
             f'<p class="meta">{E(count)}</p>\n'
-            f'    <a class="open" href="{E(sp["slug"])}.html">Open {E(sp["title"].lower())}</a>\n'
+            f'    <a class="open" href="{E(sp["slug"])}.html">Open<span class="sn"> {E(sp["title"].lower())}</span></a>\n'
             f'    <details class="jump">\n      <summary>Jump to a condition</summary>\n      <ul>{jump}</ul>\n    </details>\n  </li>')
 
     index = fill(index_tpl, {
