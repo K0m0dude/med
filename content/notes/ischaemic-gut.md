@@ -2,6 +2,7 @@
 title: Ischaemic gut (mesenteric ischaemia and ischaemic colitis)
 specialty:
   - content/specialties/gastroenterology-and-hepatology.md
+  - content/specialties/acute-medicine.md
 category: content/categories/surgery.md
 short: Ischaemic gut
 keywords: >-
