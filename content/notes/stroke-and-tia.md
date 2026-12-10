@@ -3,6 +3,7 @@ title: "Cerebrovascular disease: TIA and stroke (ischaemic and haemorrhagic)"
 specialty:
   - content/specialties/acute-medicine.md
   - content/specialties/cardiology.md
+  - content/specialties/vascular-surgery.md
 category: content/categories/neurology.md
 short: Stroke and TIA
 keywords: >-
