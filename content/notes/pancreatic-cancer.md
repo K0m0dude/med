@@ -2,6 +2,7 @@
 title: Pancreatic cancer
 specialty:
   - content/specialties/gastroenterology-and-hepatology.md
+  - content/specialties/cancer-medicine.md
 category: content/categories/haem-and-oncology.md
 short: Pancreatic cancer
 keywords: >-
