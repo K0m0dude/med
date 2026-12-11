@@ -86,7 +86,7 @@ footer p{margin:6px 0}
 .spec h2{font-family:Newsreader,Georgia,serif;font-weight:700;font-size:24px;line-height:1.15;margin:0 0 6px}
 .spec p{margin:0 0 12px;max-width:62ch}
 .spec .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
-.open{display:inline-block;position:relative;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:12px;text-decoration:none;padding:6px 18px;border-radius:6px}
+.open{display:inline-block;position:relative;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:16px;text-decoration:none;padding:10px 32px;border-radius:6px}
 .open .sn{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .open:hover{filter:brightness(1.08)}
 .jump{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
@@ -108,7 +108,7 @@ footer p{margin:6px 0}
 .boxes .spec h2{font-size:17px;margin-bottom:4px;overflow-wrap:break-word}
 .boxes .spec h2+p:not(.meta){display:none}
 .boxes .spec .meta{font-size:12px;line-height:1.35;margin:auto 0 8px}
-.boxes .open{text-align:center;padding:5px 8px}
+.boxes .open{font-size:12px;text-align:center;padding:5px 8px}
 .boxes .jump{margin-top:8px;padding-top:4px}
 .boxes .jump summary{font-size:12px}
 .boxes .spec:has(.jump[open]){grid-column:1/-1}
